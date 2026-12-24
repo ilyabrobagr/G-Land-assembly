@@ -1,0 +1,29 @@
+{
+  "server": "",
+  "packages": {
+    "basic": {
+      "version": "1.0.0",
+      "loader": "0.19.5",
+      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%29.zip",
+      "sha256": "4c22145d563f02625d523722afacfd81029093b8472c411cb6d5577b94bc4b73"
+    },
+    "medium": {
+      "version": "1.0.0",
+      "loader": "0.19.5",
+      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F%29.zip",
+      "sha256": "44efc4d3c576d52882fb94cbbb975aca773849c4e2c6eb5c83e9f63cb4069b45"
+    },
+    "minimal": {
+      "version": "1.0.0",
+      "loader": "0.19.5",
+      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BA%D0%B8%29.zip",
+      "sha256": "6515e8aa4c6dc2d08b0b709bc7bb53af00af6707ca3c81860de6149199497d20"
+    },
+    "author": {
+      "version": "1.0.0",
+      "loader": "0.19.5",
+      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%92%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B0%29.zip",
+      "sha256": "b86bfdda7ce074deeacaefcdfb7b2a0a8d53d49eb0004fb2b0854944c4eed28d"
+    }
+  }
+}
