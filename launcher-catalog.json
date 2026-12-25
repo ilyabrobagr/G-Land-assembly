@@ -2,28 +2,100 @@
   "server": "",
   "packages": {
     "basic": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "loader": "0.19.5",
-      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%91%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F%29.zip",
-      "sha256": "4c22145d563f02625d523722afacfd81029093b8472c411cb6d5577b94bc4b73"
+      "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-basic.zip",
+      "sha256": "10411bf318256baebb1244659bcf3da5c8b6b8de5918cff449bf1d75b6c745a6",
+      "update": {
+        "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-basic.zip",
+        "sha256": "10411bf318256baebb1244659bcf3da5c8b6b8de5918cff449bf1d75b6c745a6"
+      },
+      "downloads": [
+        {
+          "size": 5467200,
+          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/i5Yuafoq/EuphoriaPatcher-1.11.2-r5.10-fabric.jar",
+          "sha512": "bcc256f7e5f786da0c115be52a54184c752985887993602f8d2a9a5da3cde8a7d7eb7a069e681586850f97ffc10fc6d408b2657f0a4ce390a2ec24056c294522",
+          "path": "mods/EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
+        },
+        {
+          "size": 567387,
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+          "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+          "path": "shaderpacks/ComplementaryReimagined_r5.10.zip"
+        }
+      ]
     },
     "medium": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "loader": "0.19.5",
-      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F%29.zip",
-      "sha256": "44efc4d3c576d52882fb94cbbb975aca773849c4e2c6eb5c83e9f63cb4069b45"
+      "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-medium.zip",
+      "sha256": "fdba126c63519d2c9620c8083ea82a328be0623692f717adc529b89cb702c347",
+      "update": {
+        "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-medium.zip",
+        "sha256": "fdba126c63519d2c9620c8083ea82a328be0623692f717adc529b89cb702c347"
+      },
+      "downloads": [
+        {
+          "size": 5467200,
+          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/i5Yuafoq/EuphoriaPatcher-1.11.2-r5.10-fabric.jar",
+          "sha512": "bcc256f7e5f786da0c115be52a54184c752985887993602f8d2a9a5da3cde8a7d7eb7a069e681586850f97ffc10fc6d408b2657f0a4ce390a2ec24056c294522",
+          "path": "mods/EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
+        },
+        {
+          "size": 567387,
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+          "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+          "path": "shaderpacks/ComplementaryReimagined_r5.10.zip"
+        }
+      ]
     },
     "minimal": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "loader": "0.19.5",
-      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BA%D0%B8%29.zip",
-      "sha256": "6515e8aa4c6dc2d08b0b709bc7bb53af00af6707ca3c81860de6149199497d20"
+      "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-minimal.zip",
+      "sha256": "5ebb44bd7cc3967765d1f8ce8cd21693f7ecb7b1ca84132f2607bfc34b01c46d",
+      "update": {
+        "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-minimal.zip",
+        "sha256": "5ebb44bd7cc3967765d1f8ce8cd21693f7ecb7b1ca84132f2607bfc34b01c46d"
+      },
+      "downloads": [
+        {
+          "size": 5467200,
+          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/i5Yuafoq/EuphoriaPatcher-1.11.2-r5.10-fabric.jar",
+          "sha512": "bcc256f7e5f786da0c115be52a54184c752985887993602f8d2a9a5da3cde8a7d7eb7a069e681586850f97ffc10fc6d408b2657f0a4ce390a2ec24056c294522",
+          "path": "mods/EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
+        },
+        {
+          "size": 567387,
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+          "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+          "path": "shaderpacks/ComplementaryReimagined_r5.10.zip"
+        }
+      ]
     },
     "author": {
-      "version": "1.0.0",
+      "version": "1.0.2",
       "loader": "0.19.5",
-      "archive": "https://media.githubusercontent.com/media/ilyabrobagr/G-Land-assembly/e8357e9c601cfdc94673ef6b8ca2dc32c86d8275/G-Lands%20%28%D0%92%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B0%29.zip",
-      "sha256": "b86bfdda7ce074deeacaefcdfb7b2a0a8d53d49eb0004fb2b0854944c4eed28d"
+      "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-author.zip",
+      "sha256": "e161060ede40904c98b6c48084b0b708c357fcb9b9fcc57e00b55c2a6f30ed88",
+      "update": {
+        "archive": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.2/g-lands-author.zip",
+        "sha256": "e161060ede40904c98b6c48084b0b708c357fcb9b9fcc57e00b55c2a6f30ed88"
+      },
+      "downloads": [
+        {
+          "size": 5467200,
+          "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/i5Yuafoq/EuphoriaPatcher-1.11.2-r5.10-fabric.jar",
+          "sha512": "bcc256f7e5f786da0c115be52a54184c752985887993602f8d2a9a5da3cde8a7d7eb7a069e681586850f97ffc10fc6d408b2657f0a4ce390a2ec24056c294522",
+          "path": "mods/EuphoriaPatcher-1.11.2-r5.10-fabric.jar"
+        },
+        {
+          "size": 567387,
+          "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip",
+          "sha512": "edced01fb330af215ac73b8d9d31011565089f971f87145b87f413f40ee2128b48970aed26f8e5e879899647ec847b3eefca64bfc013aabbcf25275a207f663d",
+          "path": "shaderpacks/ComplementaryReimagined_r5.10.zip"
+        }
+      ]
     }
   }
 }
