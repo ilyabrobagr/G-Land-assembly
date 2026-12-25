@@ -1,0 +1,42 @@
+name: Build and verify G-Lands 1.0.2 assets
+on:
+  push:
+    branches: [release/glands-1.0.2]
+permissions:
+  contents: write
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Get the assembly inputs
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+        run: |
+          git init .
+          git fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Rebuild and verify each archive
+        run: python3 release-1.0.2/build.py
+      - name: Upload verified assets to the draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ilyabrobagr/G-Land-assembly
+        run: |
+          set -euo pipefail
+          [ "$(gh api "repos/$GH_REPO/releases/497364837" --jq .draft)" = true ]
+          release="repos/$GH_REPO/releases/497364837/assets"
+          for file in release-output/*.zip release-output/SHA256SUMS-1.0.2.json; do
+            name="$(basename "$file")"
+            expect="sha256:$(sha256sum "$file" | cut -d' ' -f1)"
+            state="$(gh api "$release" | jq -r --arg n "$name" '.[]|select(.name==$n)|.state')"
+            if [ "$state" = starter ]; then
+              id="$(gh api "$release" | jq -r --arg n "$name" '.[]|select(.name==$n)|.id')"
+              gh api --method DELETE "repos/$GH_REPO/releases/assets/$id"
+            elif [ "$state" = uploaded ]; then
+              gh api "$release" | jq -e --arg n "$name" --arg h "$expect" 'any(.[]; .name==$n and .digest==$h)'
+              continue
+            fi
+            gh release upload v1.0.2 "$file"
+            gh api "$release" | jq -e --arg n "$name" --arg h "$expect" 'any(.[]; .name==$n and .state=="uploaded" and .digest==$h)'
+          done
