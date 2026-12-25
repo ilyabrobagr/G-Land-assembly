@@ -97,5 +97,11 @@
         }
       ]
     }
+  },
+  "launcher": {
+    "version": "1.0.3",
+    "url": "https://github.com/ilyabrobagr/G-Land-assembly/releases/download/v1.0.3/G-Lands-Launcher-1.0.3.exe",
+    "sha256": "a1c92b8db7dc658635cf26cb4f961b8cffb31b55db7d9cbbb132cdc8a15a3611",
+    "size": 19094016
   }
 }
